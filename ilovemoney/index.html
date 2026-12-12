@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>I Love Money: Private Offline Expense Tracker for India</title>
+<meta name="description" content="I Love Money is a private, offline expense tracker for Android. Add expenses in two taps from home-screen widgets, track budgets and goals, import CSV or Excel statements. No bank login, no account.">
+<meta name="theme-color" content="#F2F2F5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1013" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://sweathkumar.com/ilovemoney/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/ilovemoney/icon-512.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sweath Kumar">
+<meta property="og:title" content="I Love Money: Private Offline Expense Tracker for India">
+<meta property="og:description" content="Add expenses in two taps from your home screen. No bank login, no account, no internet permission.">
+<meta property="og:url" content="https://sweathkumar.com/ilovemoney/">
+<meta property="og:image" content="https://sweathkumar.com/ilovemoney/og.png">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="1000">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="I Love Money: Private Offline Expense Tracker for India">
+<meta name="twitter:description" content="Add expenses in two taps from your home screen. No bank login, no account, no internet permission.">
+<meta name="twitter:image" content="https://sweathkumar.com/ilovemoney/og.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "I Love Money: Expense Tracker",
+  "operatingSystem": "Android",
+  "applicationCategory": "FinanceApplication",
+  "description": "A private, offline expense tracker for India with manual entry from home-screen widgets, recurring transactions, budgets, goals, reports and CSV or Excel statement import.",
+  "softwareVersion": "2.0.0",
+  "image": "https://sweathkumar.com/ilovemoney/icon-512.png",
+  "url": "https://sweathkumar.com/ilovemoney/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.sweathkumar.ilovemoney",
+  "inLanguage": "en-IN",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
+  "author": { "@type": "Person", "name": "Sweath Kumar", "url": "https://sweathkumar.com/" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Does I Love Money need a bank login or an account?", "acceptedAnswer": { "@type": "Answer", "text": "No. There is no sign-up, no bank login and no account system. You add transactions yourself or import a statement file." } },
+    { "@type": "Question", "name": "Where is my data stored?", "acceptedAnswer": { "@type": "Answer", "text": "Only on your phone, in the app's private storage. The app has no internet permission, so it cannot send your data anywhere. Cloud backup and device transfer are turned off." } },
+    { "@type": "Question", "name": "Does the app read my SMS or notifications?", "acceptedAnswer": { "@type": "Answer", "text": "No. It has no SMS access and no notification access. Transactions come from your own entries, recurring rules and imported files." } },
+    { "@type": "Question", "name": "Can I import my bank statement?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. You can import CSV or Excel statements. The file is read on your phone, the transactions are saved and the file itself is not kept. Check important figures against your bank statement." } },
+    { "@type": "Question", "name": "How do I delete my data?", "acceptedAnswer": { "@type": "Answer", "text": "Go to Profile, then Data backup, then Delete all data. You can also export your data as CSV first. Uninstalling the app removes its data too." } }
+  ]
+}
+</script>
+<style>
+  :root { color-scheme: light dark; --fg:#17181C; --muted:#5f6168; --bg:#F2F2F5; --card:#fff; --line:rgba(0,0,0,.08); --accent:#1A73E8; --on-accent:#fff; --a2:#0E8F78; --a1:#6a55e8; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#E6E7EC; --muted:#9A9BA2; --bg:#0F1013; --card:#1B1C20; --line:rgba(255,255,255,.1); --accent:#7BAAF7; --on-accent:#0F1013; --a2:#4ff0d0; --a1:#9d8cff; } }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; overflow-x:hidden; }
+  a { color:var(--accent); }
+  .wrap { max-width:1000px; margin:0 auto; padding:0 16px; }
+  header.bar { padding:16px 0; font-size:14px; }
+  header.bar a { text-decoration:none; color:var(--muted); }
+  .hero { display:grid; grid-template-columns:1fr; gap:24px; padding:24px 0 48px; justify-items:start; }
+  .hero img.icon { width:88px; height:88px; border-radius:22px; box-shadow:0 8px 24px rgba(0,0,0,.2); }
+  h1 { margin:0; font-size:clamp(30px,7vw,52px); line-height:1.1; letter-spacing:-.02em; }
+  .pitch { margin:0; font-size:clamp(17px,3.5vw,20px); color:var(--muted); max-width:36em; }
+  .cta { display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
+  .btn { display:inline-flex; align-items:center; gap:8px; padding:12px 22px; border-radius:999px; background:var(--accent); color:var(--on-accent); font-weight:600; text-decoration:none; min-height:44px; }
+  .btn:hover { filter:brightness(1.08); } .btn:focus-visible, a:focus-visible { outline:3px solid var(--a2); outline-offset:2px; }
+  .btn.ghost { background:transparent; color:var(--fg); border:1px solid var(--line); }
+  .note { font-size:14px; color:var(--muted); margin:0; }
+  h2 { font-size:clamp(22px,4.5vw,30px); margin:0 0 16px; letter-spacing:-.01em; }
+  section.block { padding:32px 0; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr)); gap:12px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 20px; }
+  .card svg { width:28px; height:28px; stroke:var(--accent); fill:none; stroke-width:1.75; stroke-linecap:round; stroke-linejoin:round; margin-bottom:8px; }
+  .card h3 { margin:0 0 4px; font-size:17px; } .card p { margin:0; color:var(--muted); font-size:15px; }
+  .shots { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr)); gap:14px; }
+  .shots img { width:100%; height:auto; border-radius:16px; border:1px solid var(--line); display:block; background:var(--card); }
+  .shots figure { margin:0; } .shots figcaption { font-size:14px; color:var(--muted); margin-top:6px; text-align:center; }
+  .privacy { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:24px 20px; }
+  .privacy ul { margin:0 0 12px; padding-left:20px; color:var(--muted); } .privacy li { margin:4px 0; }
+  details { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 18px; margin:8px 0; }
+  summary { cursor:pointer; font-weight:600; } details p { margin:8px 0 0; color:var(--muted); }
+  footer { padding:32px 0 56px; font-size:14px; color:var(--muted); border-top:1px solid var(--line); margin-top:32px; }
+  footer a { margin-right:14px; }
+  @media (prefers-reduced-motion: no-preference) {
+    @keyframes rise { from { opacity:0; transform:translateY(14px); } to { opacity:1; transform:none; } }
+    @keyframes lift { from { transform:translateY(10px); } to { transform:none; } }
+    .card, .shots figure { animation:rise .6s cubic-bezier(.22,1,.36,1) both; }
+    .hero > * { animation:lift .6s cubic-bezier(.22,1,.36,1) both; } /* text stays visible even if animations are paused */
+    .hero > :nth-child(2) { animation-delay:.08s; } .hero > :nth-child(3) { animation-delay:.16s; } .hero > :nth-child(4) { animation-delay:.24s; }
+    .grid .card:nth-child(2n) { animation-delay:.08s; } .grid .card:nth-child(3n) { animation-delay:.14s; }
+    .shots figure:nth-child(2) { animation-delay:.08s; } .shots figure:nth-child(3) { animation-delay:.16s; } .shots figure:nth-child(4) { animation-delay:.24s; }
+  }
+  @media (min-width:720px) { .hero { grid-template-columns:auto 1fr; align-items:center; column-gap:32px; } .hero img.icon { width:140px; height:140px; border-radius:32px; grid-row:span 3; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="bar"><a href="/">&larr; sweathkumar.com</a></header>
+
+  <main>
+    <div class="hero">
+      <img class="icon" src="/ilovemoney/icon-512.png" width="512" height="512" alt="I Love Money app icon">
+      <h1>I Love Money</h1>
+      <p class="pitch">A private expense tracker for India that lives on your phone. Add an expense in two taps, with no bank login and no account.</p>
+      <div class="cta">
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.sweathkumar.ilovemoney" rel="noopener">Get it on Google Play</a>
+        <span class="note">Android &middot; Free &middot; Version 2.0.0</span>
+      </div>
+    </div>
+
+    <section class="block" aria-labelledby="features">
+      <h2 id="features">What you get</h2>
+      <div class="grid">
+        <div class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M12 8v6M9 11h6"/></svg><h3>Two-tap entry</h3><p>Add expenses from home-screen widgets or the quick add sheet.</p></div>
+        <div class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16"/><path d="M3 21v-5h5"/></svg><h3>Recurring transactions</h3><p>Set up rent, salary and subscriptions once and let them post on schedule.</p></div>
+        <div class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><h3>Reminders and alerts</h3><p>A daily logging reminder and budget alerts, at times you choose.</p></div>
+        <div class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M12 12v6m-3-3 3 3 3-3"/></svg><h3>CSV and Excel import</h3><p>Bring in bank statements. The file is read on your phone and not kept.</p></div>
+        <div class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></svg><h3>Reports</h3><p>See where money goes by category, month and account.</p></div>
+        <div class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg><h3>Budgets and goals</h3><p>Set monthly limits and savings goals, and watch your progress.</p></div>
+        <div class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 5 5 19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg><h3>Percent widget</h3><p>A home-screen widget that shows percentages only and never amounts.</p></div>
+        <div class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 17v4M17 19h4"/></svg><h3>Liquid Glass design</h3><p>A clean, glassy look in light and dark themes.</p></div>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="screens">
+      <h2 id="screens">Screenshots</h2>
+      <div class="shots">
+        <figure><img src="/ilovemoney/screens/screenshot_1_overview.png" width="1080" height="1920" loading="lazy" decoding="async" alt="I Love Money overview screen showing balance, spending summary and recent transactions"><figcaption>Overview</figcaption></figure>
+        <figure><img src="/ilovemoney/screens/screenshot_2_activity.png" width="1080" height="1920" loading="lazy" decoding="async" alt="I Love Money activity screen listing transactions grouped by day"><figcaption>Activity</figcaption></figure>
+        <figure><img src="/ilovemoney/screens/screenshot_3_analytics.png" width="1080" height="1920" loading="lazy" decoding="async" alt="I Love Money analytics screen with spending charts by category"><figcaption>Analytics</figcaption></figure>
+        <figure><img src="/ilovemoney/screens/screenshot_5_reports.png" width="1080" height="1920" loading="lazy" decoding="async" alt="I Love Money reports screen with a monthly spending report"><figcaption>Reports</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="privacy">
+      <div class="privacy">
+        <h2 id="privacy">Private by design</h2>
+        <ul>
+          <li>No account and no bank login.</li>
+          <li>No internet permission, so the app cannot send your data anywhere.</li>
+          <li>No SMS or notification access.</li>
+          <li>Everything stays in the app's private storage on your phone.</li>
+        </ul>
+        <a href="/ilovemoney/privacy-policy/">Read the full privacy policy</a>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="faq">
+      <h2 id="faq">Questions</h2>
+      <details><summary>Does I Love Money need a bank login or an account?</summary><p>No. There is no sign-up, no bank login and no account system. You add transactions yourself or import a statement file.</p></details>
+      <details><summary>Where is my data stored?</summary><p>Only on your phone, in the app's private storage. The app has no internet permission, so it cannot send your data anywhere. Cloud backup and device transfer are turned off.</p></details>
+      <details><summary>Does the app read my SMS or notifications?</summary><p>No. It has no SMS access and no notification access. Transactions come from your own entries, recurring rules and imported files.</p></details>
+      <details><summary>Can I import my bank statement?</summary><p>Yes. You can import CSV or Excel statements. The file is read on your phone, the transactions are saved and the file itself is not kept. Check important figures against your bank statement.</p></details>
+      <details><summary>How do I delete my data?</summary><p>Go to Profile, then Data backup, then Delete all data. You can also export your data as CSV first. Uninstalling the app removes its data too.</p></details>
+    </section>
+  </main>
+
+  <footer>
+    <a href="/ilovemoney/privacy-policy/">Privacy Policy</a><a href="/ilovemoney/terms/">Terms of Use</a><a href="mailto:sweathkumarpersonal@gmail.com">Contact</a><a href="/">sweathkumar.com</a>
+    <p>I Love Money is made by Sweath Kumar. Google Play is a trademark of Google LLC.</p>
+  </footer>
+</div>
+</body>
+</html>
